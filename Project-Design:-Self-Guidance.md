@@ -5,14 +5,15 @@ This task can be broken down into two fundamental questions:
 
 Ideally, this will break down to something of a formula, like in the attached picture.
 
-### ![337724785_5589891397783378_2482072930394273032_n](https://user-images.githubusercontent.com/95897287/228331184-e419e081-f423-4868-8d98-c90ce8770d6e.jpg)
+![338674573_1259527547994632_822173196672040804_n](https://user-images.githubusercontent.com/95897287/229251914-ff1b29f2-679c-4c92-8561-a58fb5b8837b.jpg)
+
 
 *Note, func __**S**__  will start as random selection, either to be picked up or dropped by func __**F**__.
 
 
 ## ZPD and attention span (Func  _**F**_ )
 How long will humans spend with a text, given its percieved difficulty/their familiarity with it?
-This piece of function _F_ will be one of the main driving factors of the model's agency. It helps answer when we switch by assessing perplexity with 
+This piece of function _F_ will be one of the main driving factors of the model's agency. It helps answer when we switch by assessing perplexity. It takes the absolute difference between some ideal perplexity __p*__ and the actual perlexity measurement, where the closer that value is to 0, the more likely it is we'll continue reading from that document. If the actual measured perplexity is very high, then the document is understood to be too difficult. If it is very low, then we expect to know it well enough that it doesn't interest us. In either case, a high absolute difference is generated and we're more likely to stop. 
 
 ## Cognitive Dissonance (Func _**F**_ )
 Model's willingness to accept contradictory information/ rewrite old information.
